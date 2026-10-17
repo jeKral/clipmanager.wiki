@@ -26,3 +26,10 @@ Ručně: [GitHub Issues](https://github.com/jeKral/clipmanager/issues) — použ
 ## Diskuse
 
 Dotazy a návrhy: [GitHub Discussions](https://github.com/jeKral/clipmanager/discussions)
+
+## Další stránky
+
+- [Používání](Pouzivani) — ovládání panelu, klávesnice, kontextové menu
+- [Nastavení](Nastaveni) — všechny sekce nastavení s defaulty
+- [Soukromí a telemetrie](Soukromi) — co se posílá a co ne
+- [FAQ](FAQ) — časté dotazy
